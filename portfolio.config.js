@@ -54,9 +54,9 @@ window.PORTFOLIO = {
       repo: "https://github.com/FrogRim/signature-harness",
     },
     {
-      metric: "task success 55.6%",
+      metric: "task success 5/9 vs 4/9 (RL), 3/9 (rule), sim disabled",
       project: "졸업논문 (LLM-First Robot Control)",
-      meaning: "27개 시뮬레이션 시나리오, RL 44.4%·규칙 기반 33.3% 대비",
+      meaning: "quick test, 9 runs per method, simulation disabled: LLM-First 5/9 (55.6%) vs RL 4/9, Rule 3/9",
       repo: "https://github.com/FrogRim/LLM-First-Robot-Control",
     },
     {
@@ -66,9 +66,9 @@ window.PORTFOLIO = {
       repo: "https://github.com/FrogRim/LLM-First-Robot-Control",
     },
     {
-      metric: "physical reasoning 66.7%",
+      metric: "2/3 vs 1/3 (RL, rule)",
       project: "졸업논문 (LLM-First Robot Control)",
-      meaning: "취약 물체 실험 9회 중 6회. 소표본이라 크기와 함께만 표기",
+      meaning: "physical-property reasoning 2/3 vs 1/3 (RL, rule)",
       repo: "https://github.com/FrogRim/LLM-First-Robot-Control",
     },
     {
@@ -138,7 +138,7 @@ window.PORTFOLIO = {
       method: "Qwen2.5-14B(QLoRA) 출력을 JSON control contract로 제한해 Genesis 시뮬레이션 제어 입력으로 연결하고, 규칙 기반·RL baseline과 같은 환경에서 비교했습니다.",
       decision: "실로봇이나 실시간 제어로 주장하지 않고, 시뮬레이션에서의 계약·비교 평가로 범위를 제한했습니다. 실패 사례는 과도한 보수성·재질 중의성 유형으로 분류했습니다.",
       aiRecord: "AI는 논문 구조와 비교 표현 검토에 썼고, 최종 주장은 표본 크기를 붙인 수치로 제한했습니다.",
-      evidence: "작업 성공률 55.6% (27개 시나리오; RL 44.4%, 규칙 33.3%), 물리 추론 66.7% (9회 중 6회), 안전 마진 1.6 (baseline 0.7/0.8), valid JSON 30/30 (base and fine-tuned), 암시적 재질 추론 57.1%→71.4% (4건)",
+      evidence: "quick test, 9 runs per method, simulation disabled: LLM-First 5/9 (55.6%) vs RL 4/9, Rule 3/9, physical-property reasoning 2/3 vs 1/3 (RL, rule), glass-cup example: 1.6 vs 0.7/0.8, valid JSON 30/30 (base and fine-tuned)",
     },
   ],
   projects: [
@@ -179,7 +179,7 @@ window.PORTFOLIO = {
       description: "LLM 출력을 JSON control contract로 제한하고 규칙 기반·RL baseline과 비교 평가한 졸업논문.",
       problem: "자유 텍스트 출력은 맞는지 기계적으로 확인하기 어려운 문제",
       decision: "구조화 계약으로 출력 고정, 같은 환경에서 baseline 비교, 실패 유형 분류",
-      evidence: "작업 성공률 55.6% (27개 시나리오), valid JSON 30/30 (base and fine-tuned)",
+      evidence: "quick test, 9 runs per method, simulation disabled: LLM-First 5/9 (55.6%) vs RL 4/9, Rule 3/9, valid JSON 30/30 (base and fine-tuned)",
       stack: ["Python", "Qwen2.5", "QLoRA", "JSON Schema", "Genesis"],
       language: "Python",
       color: "#00ff88",
