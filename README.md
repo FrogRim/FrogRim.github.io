@@ -45,7 +45,7 @@ agent verification | rubric evaluation | output contract evaluation
 
 ## Robot Data Forge Claim Boundary
 
-The portfolio describes Robot Data Forge as a data trust layer with a pre/post-curation comparison on an Isaac held-out evaluator, matching the resume. Numbers are not shown on the portfolio. Real robot success, HMD/OpenXR readiness, and deployable policy are out of scope.
+The portfolio describes Robot Data Forge as a data trust layer with a pre/post-curation comparison on an Isaac held-out evaluator, matching the resume. The site states baseline 5/50 (0.10) -> candidate 40/50 (0.80), uplift 0.70, 50 rollouts per policy on held-out seeds. Real robot success, HMD/OpenXR readiness, and deployable policy are out of scope.
 
 ## Local Check
 

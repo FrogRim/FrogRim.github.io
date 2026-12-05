@@ -74,7 +74,7 @@ window.PORTFOLIO = {
     {
       metric: "held-out before / after",
       project: "Robot Data Forge",
-      meaning: "Isaac held-out evaluator에서 큐레이션 전후 비교, 주장 범위 문서화. real robot·배포 policy는 범위 밖",
+      meaning: "baseline 5/50 (0.10) -> candidate 40/50 (0.80), uplift 0.70, 50 rollouts per policy on held-out seeds. real robot·배포 policy는 범위 밖",
       repo: "https://github.com/FrogRim/RobotDataForge",
     },
   ],
@@ -193,7 +193,7 @@ window.PORTFOLIO = {
       description: "원시 robot-action trajectory를 검증된 데이터 아티팩트와 trust record로 바꾸는 data trust layer.",
       problem: "원시 궤적만으로는 학습에 쓸 수 있는지, 왜 버렸는지 판단할 수 없는 문제",
       decision: "과제 단위 검증과 Proof Package, Isaac held-out 큐레이션 전후 비교, 주장 범위 문서화",
-      evidence: "held-out 전후 비교, 범위 밖: real robot · HMD/OpenXR · 배포 가능한 policy",
+      evidence: "baseline 5/50 (0.10) -> candidate 40/50 (0.80), uplift 0.70, 50 rollouts per policy on held-out seeds. 범위 밖: real robot · HMD/OpenXR · 배포 가능한 policy",
       stack: ["FastAPI", "HDF5", "JSON Schema", "Isaac held-out eval", "Proof Package"],
       language: "Python",
       color: "#00ff88",
