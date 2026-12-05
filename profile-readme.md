@@ -46,7 +46,7 @@ portfolio = https://frogrim.github.io/
 | --- | --- | --- | --- |
 | [Agent Verification Stack](https://github.com/FrogRim/halttrace) / [Signature Harness](https://github.com/FrogRim/signature-harness) | AI coding agent가 멈추거나 “완료”를 선언했을 때 그 결과를 어떻게 믿을지의 문제 | HaltTrace는 failure context를 observer-only로 남기고, Signature Harness는 Seed/Active Slice/Oracle 검증으로 완료 조건을 닫음 | HaltTrace npm test 31/31, Signature Harness benchmark 23 / regression 5, known limits |
 | [LinguaCall](https://github.com/FrogRim/LinguaCall) | 실시간 AI 회화 MVP가 데모를 넘어 실제 브라우저 음성 왕복과 운영 배포까지 닫혀야 하는 문제 | OpenAI Realtime GA 방식으로 전환하고 `/v1/realtime/client_secrets`와 `/v1/realtime/calls` SDP flow를 분리, VPS portfolio build에서는 AppInToss를 기본 제외 | browser microphone round-trip confirmed, Realtime GA client secret/SDP flow, VITE_BUILD_APPINTOSS=false default, VPS portfolio demo deployed |
-| [LLM-First Robot Control](https://github.com/FrogRim/LLM-First-Robot-Control) | “유리컵을 조심히” 같은 자연어 안의 물리 의도를 로봇 제어 파라미터로 바꾸는 문제 | LLM 출력을 자유 텍스트가 아니라 JSON control contract로 제한하고 Genesis simulation에서 Rule/RL baseline과 비교 | JSON compliance 100%, task success 55.6%, physical inference 66.7%, simulation-limited |
+| [LLM-First Robot Control](https://github.com/FrogRim/LLM-First-Robot-Control) | “유리컵을 조심히” 같은 자연어 안의 물리 의도를 로봇 제어 파라미터로 바꾸는 문제 | LLM 출력을 자유 텍스트가 아니라 JSON control contract로 제한하고 Genesis simulation에서 Rule/RL baseline과 비교 | valid JSON 30/30 (base and fine-tuned), quick test, 9 runs per method, simulation disabled: LLM-First 5/9 (55.6%) vs RL 4/9, Rule 3/9, physical-property reasoning 2/3 vs 1/3 (RL, rule), simulation disabled |
 
 ## Supporting Evidence
 
