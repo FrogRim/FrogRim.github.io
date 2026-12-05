@@ -2,7 +2,7 @@
 
 Static GitHub Pages portfolio for [FrogRim](https://github.com/FrogRim).
 
-The page positions the work as an AI-native, verification-driven systems portfolio: three representative stories for hiring conversations, role lenses, and public evidence for supporting repositories.
+The page positions the work as an AI agent engineer portfolio with a strength in evaluation and quality: three representative cases, role lenses (Evaluation/QA, Agent Engineer, FDE/AX), and public evidence for supporting repositories.
 
 <p align="center">
   <a href="https://frogrim.github.io/">
@@ -15,10 +15,10 @@ The page positions the work as an AI-native, verification-driven systems portfol
 https://frogrim.github.io/
 
 > role
-AI-native systems builder
+AI agent engineer, strong in evaluation and quality
 
 > anchors
-agent-verification | Realtime AI product | robot-control contract
+agent verification | rubric evaluation | output contract evaluation
 ```
 
 ## Structure
@@ -34,25 +34,18 @@ agent-verification | Realtime AI product | robot-control contract
 
 ## Representative Stories
 
-1. Agent Verification Stack: [HaltTrace](https://github.com/FrogRim/halttrace) + [Signature Harness](https://github.com/FrogRim/signature-harness)
-2. [LinguaCall](https://github.com/FrogRim/LinguaCall)
-3. [LLM-First-Robot-Control](https://github.com/FrogRim/LLM-First-Robot-Control)
+1. Agent Verification Stack: [HaltTrace](https://github.com/FrogRim/halttrace) + [Signature Harness](https://github.com/FrogRim/signature-harness) (2026.05)
+2. Cairn — personal project in the pre-startup stage (not yet registered), started during OverEdge cohort 1 (2026.07~). No public repository.
+3. [LLM-First-Robot-Control](https://github.com/FrogRim/LLM-First-Robot-Control) — graduation thesis (2025.09–2026.02)
 
 ## Supporting Repositories
 
-1. [ForgeXR](https://github.com/FrogRim/ForgeXR): Robot Data Forge MVP-2 Rebase harness readiness
-2. [GPU_3DAlgorithm](https://github.com/FrogRim/GPU_3DAlgorithm)
-3. [UE5-ITD-Parser](https://github.com/FrogRim/UE5-ITD-Parser)
+1. [RobotDataForge](https://github.com/FrogRim/RobotDataForge): data trust layer and Isaac held-out pre/post-curation comparison (2026.05)
+2. [LinguaCall](https://github.com/FrogRim/LinguaCall): real-time voice product runtime (2026.03–04)
 
 ## Robot Data Forge Claim Boundary
 
-ForgeXR now shows a stronger robotics data story than the previous MVP-1+ summary:
-
-- MVP-1: learning-ready dataset artifact proof
-- MVP-1+: cross-embodiment adapter lineage and UR file-backed recorded-log proof
-- MVP-2 Rebase: policy A/B harness readiness with baseline/candidate HDF5 exports and schema-only rollout ingest
-
-The portfolio intentionally does not claim policy uplift yet. Current public evidence is `harness_ready=true`, `rollout_ingest_contract_ready=true`, `learning_results_measured=false`, `learning_proven=false`, and `proof_eligible=false`.
+The portfolio describes Robot Data Forge as a data trust layer with a pre/post-curation comparison on an Isaac held-out evaluator, matching the resume. Numbers are not shown on the portfolio. Real robot success, HMD/OpenXR readiness, and deployable policy are out of scope.
 
 ## Local Check
 
